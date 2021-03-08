@@ -8,5 +8,6 @@
 - [ ] addEventListener에 keyup, input, setTimeout을 활용하여 검색창 검색 및 업,다운키 구현
 
 ## 학습내용
-- [ ] debounce 공부하기
+- [ ] debounce이 무엇인지 알아보기
+- [ ] throttle이 무엇인지 알아보기
 - [ ] 최근검색어를 표현하였을때 어떻게 항목을 삭제할 것인가 다른 사이트들이 어떻게 동작되는지 찾아보자.
